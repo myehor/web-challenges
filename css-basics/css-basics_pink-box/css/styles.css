@@ -5,21 +5,31 @@
 }
 
 body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
   font-family: system-ui;
 }
 
 /* Put a selector here to select div elements (see index.html). */
-SELECTOR HERE {
+ div {
   font-family: cursive;
+  font-size: 36px;
   padding: 8px;
 
   /* Set the height and the width of the box to 150px. */
-
+  width: 300px;
+  height: 150px;
   /* Make the background color "hotpink". */
-
+  background-color: hotpink;
   /* Make the text color "white". */
-
+  color: white;
   /* Can you give the box round edges with a radius of 8px? */
-
+  border: 1px solid yellow;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
   /* ✨ Feel free to experiment! */
 }
