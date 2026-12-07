@@ -32,18 +32,27 @@ Make sure not to put your code into the comments, because then nothing will happ
 
 .button1 {
   /* Style me! Change my border, set a border radius or try out other styles. :) */
+  border: 5px dotted red;
+  border-radius: 10px;
 }
 
 .button2 {
   /* Style me! Change my color or background-color, or both! You can experiment with different color formats here, like HEX, RGB, etc. */
+  color: blueviolet;
+  background-color: aqua;
 }
 
 .button3 {
   /* Style me! You can test out changing the font, font size, ...*/
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 18px;
+  font-weight: 700;
 }
 
 .button4 {
   /* Style me! Can you add a shadow to this button? Try playing around with shadow properties - you can even change the shadow color, size, and more. */
+  font-size: 15px;
+  text-shadow: 1px 1px 2px red;
 }
 
 /* Feel free to play around with other properties, too. */
