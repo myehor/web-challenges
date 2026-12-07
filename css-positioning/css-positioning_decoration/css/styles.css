@@ -26,10 +26,6 @@ of them are visible and parts are covered by the card.
 
 Hint: The z-index can also be negative!
 */
-main {
-  position: relative;
-  z-index: 0;
-}
 
 .hero-card {
   max-width: 550px;
@@ -48,7 +44,7 @@ main {
   border-radius: 16px;
   rotate: -15deg;
   position: absolute;
-  z-index: -1;
+  z-index: -2;
 }
 
 .blob-2 {
