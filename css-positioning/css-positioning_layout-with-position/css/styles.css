@@ -23,6 +23,10 @@ body {
   color: #ffffff;
   box-shadow: rgba(0, 0, 0, 0.24) 0 3px 8px;
   padding: 10px 30px;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  width: 100%;
 }
 
 .header__subheading {
@@ -43,6 +47,11 @@ body {
   height: 48px;
   color: #ffffff;
   background: #370182;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  text-align: center;
+  line-height: 48px;
 }
 
 /**
@@ -50,6 +59,7 @@ body {
  * Define the card as the reference frame for its descendant elements that require absolute positioning.
  */
 .card {
+  position: relative;
   max-width: 90%;
   margin: 30px auto;
   padding: 20px;
@@ -74,6 +84,9 @@ body {
   padding: 6px 12px;
   border-radius: 50%;
   box-shadow: rgba(0, 0, 0, 0.24) 0 3px 8px;
+  position: absolute;
+  top: 5px;
+  right: 5px;
 }
 
 /**
@@ -87,4 +100,8 @@ body {
   border-radius: 5px;
   background-color: #ff4a11;
   box-shadow: 0 6px 8px rgba(0, 0, 0, 0.4);
+  position: fixed;
+  z-index: 2;
+  right: 60px;
+  bottom: 60px;
 }
