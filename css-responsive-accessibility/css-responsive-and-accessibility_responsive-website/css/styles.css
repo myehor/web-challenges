@@ -19,6 +19,7 @@ of the introduction. */
   /* Unit Variables*/
 
   --gap: 20px;
+  --desktop-gap: 30px;
 
   --header-brand: 4rem;
   --header-brand-line-height: 7rem;
@@ -238,10 +239,46 @@ CSS based on conditions such as viewport width, etc. */
 
 /* Media Query Tablet */
 /* --- */
-/* Replace this comment with your media query. */
-/* --- */
+@media (min-width: 600px) {
+  .card-section {
+    display: flex;
+    flex-direction: row;
+    gap: var(--gap);
+    flex-wrap: wrap;
+    padding: 0 var(--gap);
+  }
+
+  .product-card {
+    width: calc(50% - var(--gap) / 2);
+  }
+
+  .intro-text {
+    display: block;
+    width: calc(50% - var(--gap) / 2);
+  }
+}
 
 /* Media Query Desktop */
 /* --- */
-/* Replace this comment with your media query. */
-/* --- */
+@media (min-width: 1200px) {
+  .card-section {
+    gap: 30px;
+  }
+
+  .product-card {
+    width: calc(50% - var(--desktop-gap) / 2);
+  }
+
+  .intro-text {
+    width: calc(50% - var(--desktop-gap) / 2);
+  }
+
+  .--forest {
+    width: 100%;
+    height: 400px;
+  }
+
+  .--desert {
+    margin: 0 auto;
+  }
+}
