@@ -11,6 +11,12 @@ console.clear();
 
 // --v-- write your code here --v--
 
+let postTitle = 'Kleine Schritte, große Veränderungen!';
+let postText = 'Jeder neue Tag bietet die Möglichkeit, etwas Neues zu lernen und sich weiterzuentwickeln. Wichtig ist nicht, wie schnell man sein Ziel erreicht, sondern dass man niemals aufhört, daran zu arbeiten. Erfolg entsteht durch Geduld, Motivation und kontinuierliche Verbesserung.';
+let numberOfLikes = 5600;
+const userName = 'Manuel Neuer';
+let isReported = true;
+
 // --^-- write your code here --^--
 
 /*
@@ -18,5 +24,13 @@ console.clear();
 */
 
 // --v-- write your code here --v--
+console.log (postTitle);
+console.log (postText);
+console.log (numberOfLikes);
+console.log (userName);
+console.log (isReported);
 
+numberOfLikes++;
+
+console.log (numberOfLikes);
 // --^-- write your code here --^--
