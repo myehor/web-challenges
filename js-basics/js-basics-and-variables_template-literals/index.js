@@ -14,7 +14,7 @@ const deliveryDays = 2;
 */
 
 // --v-- write your code here --v--
-
+console.log (`Hello ${customerName}, welcome to ${city}!`);
 // --^-- write your code here --^--
 
 /*
@@ -23,7 +23,7 @@ const deliveryDays = 2;
 */
 
 // --v-- write your code here --v--
-
+console.log (`${customerName} ordered ${quantity} ${item}(s) for ${pricePerItem * quantity} €`);
 // --^-- write your code here --^--
 
 /*
@@ -31,7 +31,7 @@ const deliveryDays = 2;
 */
 
 const oldMessage =
-	"Dear " + customerName + ", your " + item + " will arrive in " + city + " in " + deliveryDays + " days.";
+	`Dear ${customerName}, your ${item} will arrive in ${city} in ${deliveryDays} days.`;
 console.log(oldMessage);
 
 // --v-- write your code here --v--
@@ -47,5 +47,9 @@ console.log(oldMessage);
 */
 
 // --v-- write your code here --v--
-
+console.log (
+  `Receipt for ${customerName}
+${quantity} x ${item}: ${pricePerItem * quantity} €
+Thank you!`
+);
 // --^-- write your code here --^--
