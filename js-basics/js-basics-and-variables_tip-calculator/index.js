@@ -14,3 +14,10 @@ based on the cost of the meal and the percentage of the tip.
 
 4. Log a message to the console that includes the meal cost, tip amount, and total cost.
 */
+
+let mealCost = 50;
+let tipPercentage = 0.1;
+let tipAmount = tipPercentage * mealCost;
+let totalCost = mealCost + tipAmount;
+
+console.log(`The value of the meal is ${mealCost}, the tip amount is ${tipAmount}, and the total cost is ${totalCost}.`);
