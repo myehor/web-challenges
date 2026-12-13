@@ -18,5 +18,17 @@ Hint: You can combine text and variables using the `+` operator.
 */
 
 const yearsPracticing = Number(process.argv[2]); // This takes the `<years>` entered in the command `node index.js <years>`.
+const tenYearsPracticing = 10 * 365;
 
 console.log("You've been practicing for: " + yearsPracticing + " years");
+
+let practicingDays = yearsPracticing * 365;
+let remainingDaysToTenYearsPracticing = tenYearsPracticing - practicingDays;
+let percentageOfTheCompletedMilestone = yearsPracticing * 10;
+let hoursPracticing = practicingDays;
+
+console.log(practicingDays);
+console.log(remainingDaysToTenYearsPracticing);
+console.log(percentageOfTheCompletedMilestone);
+console.log(hoursPracticing);
+
