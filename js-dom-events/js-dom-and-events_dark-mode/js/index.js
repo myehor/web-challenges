@@ -16,3 +16,4 @@ lightModeButton.addEventListener('click', () => {
 toggleButton.addEventListener('click', () => {
   bodyElement.classList.toggle('dark');
 });
+
