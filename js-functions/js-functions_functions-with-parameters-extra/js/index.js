@@ -6,7 +6,9 @@ console.clear();
    The formula is: square = number * number
 */
 
-function printSquare(number) {}
+function printSquare(number) {
+  console.log(number * number);
+}
 
 printSquare(3);
 printSquare(5);
@@ -18,9 +20,14 @@ printSquare(5);
 */
 
 // Uncomment the following function calls and implement the function `printCircumference`.
+function printCircumference(circleRadius) {
+  let circumference = 2 * Math.PI * circleRadius;
 
-// printCircumference(4);
-// printCircumference(6);
+  console.log(circumference);
+}
+
+printCircumference(4);
+printCircumference(6);
 
 /*
 3: Write a function that accepts the width and length of a rectangle
@@ -31,6 +38,11 @@ printSquare(5);
 */
 
 // Uncomment the following function calls and implement the function `printRectangleArea`.
+function printRectangleArea(width, length) {
+  let rectangleArea = width * length;
 
-// printRectangleArea(5, 7);
-// printRectangleArea(3, 4);
+  console.log(`The area of the rectangle is ${rectangleArea}`);
+}
+
+printRectangleArea(5, 7);
+printRectangleArea(3, 4);
