@@ -9,7 +9,10 @@ console.clear();
 */
 
 // --v-- write your code here --v--
-
+let bookTitle = 'The Lord of the Javascript';
+let bookAuthor = 'Mario';
+let bookRating = 4.2;
+let bookSales = 120;
 // --^-- write your code here --^--
 
 /*
@@ -27,6 +30,15 @@ Then:
 */
 
 // --v-- write your code here --v--
+logBookData();
+console.log('---------update---------');
+
+bookSales = 150;
+bookRating = 4.6;
+
+logBookData();
+
+console.log('---------with a function---------');
 
 // --^-- write your code here --^--
 
@@ -40,5 +52,21 @@ Then:
 */
 
 // --v-- write your code here --v--
+function logBookData() {
+  console.log(bookTitle);
+  console.log(bookAuthor);
+  console.log(bookRating);
+  console.log(bookSales);
+}
+
+logBookData();
+
+bookSales = 180;
+
+logBookData();
+
+bookSales = 210;
+
+logBookData();
 
 // --^-- write your code here --^--
